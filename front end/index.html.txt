@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Webpage</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="logo">✨ MyBrand</div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <button class="nav-btn">Login</button>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Welcome to the Future of Frontend</h1>
+      <p>Build stunning and responsive websites with ease using modern technologies.</p>
+      <button class="cta-btn">Get Started</button>
+    </div>
+  </header>
+
+  <section class="features">
+    <div class="feature-card">
+      <h3>⚡ Fast Performance</h3>
+      <p>Optimized for speed and performance across all devices.</p>
+    </div>
+    <div class="feature-card">
+      <h3>🎨 Clean UI</h3>
+      <p>Modern, minimalist design that’s pleasing to the eye.</p>
+    </div>
+    <div class="feature-card">
+      <h3>📱 Fully Responsive</h3>
+      <p>Looks perfect on mobile, tablet, and desktop screens.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 MyBrand. Built with ❤️ and clean code.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
